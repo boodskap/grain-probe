@@ -1,0 +1,14 @@
+partdown 3
+part "Gasket" {
+  material "EPDM rubber" (density: 1200 kg/m3)
+  color "#2c2c2e"
+  made by cut
+  use plate = part("roof_plate.part")
+  param t = 2 mm in 1..4 mm "Thickness"
+  param hole_d = 26 mm in 20..40 mm "Middle hole"
+  // Keeps rain out of the grain
+  sketch plan on xy { outline = circle(d: plate.plate_d) - circle(d: hole_d) }
+  sheet = extrude(plan, t)
+  screws = hole(sheet.top, at: ring(center: [0, 0], d: plate.plate_d - 22 mm, count: 4, start: 45 deg), d: 6 mm)
+  frame top = place(sheet.top, at: [0, 0])
+}

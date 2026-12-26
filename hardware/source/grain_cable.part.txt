@@ -1,0 +1,20 @@
+partdown 3
+part "Sensor cable" {
+  bought
+  designation "Grain temperature cable: steel rope core, PE jacket, five DS18B20, three wires. Drawn short"
+  mass 900 g
+  color "#3b4046"
+  // rough: makers differ. Measure yours
+  param d = 14 mm in 8..20 mm "Cable diameter"
+  param pitch = 44 mm in 30..200 mm "Sensor spacing as drawn"
+  let r = d / 2
+  let len = 5 * pitch
+  // A smooth jacket, so that the grain slides along it, with a sensor in each thicker place
+  sketch half on xz { half = polygon([[0, 0], [r, 0], [r, -(1 * pitch - 22 mm) + 11 mm], [r + 1.6 mm, -(1 * pitch - 22 mm) + 7 mm], [r + 1.6 mm, -(1 * pitch - 22 mm) + -7 mm], [r, -(1 * pitch - 22 mm) + -11 mm], [r, -(2 * pitch - 22 mm) + 11 mm], [r + 1.6 mm, -(2 * pitch - 22 mm) + 7 mm], [r + 1.6 mm, -(2 * pitch - 22 mm) + -7 mm], [r, -(2 * pitch - 22 mm) + -11 mm], [r, -(3 * pitch - 22 mm) + 11 mm], [r + 1.6 mm, -(3 * pitch - 22 mm) + 7 mm], [r + 1.6 mm, -(3 * pitch - 22 mm) + -7 mm], [r, -(3 * pitch - 22 mm) + -11 mm], [r, -(4 * pitch - 22 mm) + 11 mm], [r + 1.6 mm, -(4 * pitch - 22 mm) + 7 mm], [r + 1.6 mm, -(4 * pitch - 22 mm) + -7 mm], [r, -(4 * pitch - 22 mm) + -11 mm], [r, -(5 * pitch - 22 mm) + 11 mm], [r + 1.6 mm, -(5 * pitch - 22 mm) + 7 mm], [r + 1.6 mm, -(5 * pitch - 22 mm) + -7 mm], [r, -(5 * pitch - 22 mm) + -11 mm], [r, -len + 3 mm], [r - 3 mm, -len], [0, -len]], corner: 0) }
+  jacket = revolve(half, axis: y)
+  // Steel eye that carries the whole pull. The three wires leave beside it
+  sketch ferrule_plan on xy { sleeve = circle(d: 11 mm) }
+  ferrule = extrude(ferrule_plan, 22 mm)
+  eye = tube(d: 5 mm, along: [[0, 0, 18 mm], [-9 mm, 0, 30 mm], [-9 mm, 0, 42 mm], [0, 0, 50 mm], [9 mm, 0, 42 mm], [9 mm, 0, 30 mm], [0, 0, 18 mm]], bend: 4 mm)
+  frame top = place(origin: [0, 0, 50 mm], z: [0, 0, 1])
+}

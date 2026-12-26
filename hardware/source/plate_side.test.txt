@@ -1,0 +1,100 @@
+{
+ "title": "Plate: sideways push",
+ "format": "5.159",
+ "target": 2,
+ "body": "roof_plate",
+ "inputs": [
+  "hood.top",
+  "stand.room_h",
+  "stand.deck_t"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=d1lyz1mt2166136261;axis=z;parts=4q21q,1,0 5gjkq,1,0 acm94,1,0 ddtuj,1,0 f15ex,1,0 i603r,1,0 k78i2,1,1 mjtdy,1,1 n3jws,1,0 ojxsz,1,0 pqqrd,1,1 rvfg0,1,0 stak5,1,0 uojy0,5,0 xv9kv,4,0 zudu9,1,0;k78i2:contact=-70,70,-57,57 -70,70,-29,29 0,12,12,12;mjtdy:contact=-70,70,-11,11 -70,70,-9.5,9.5 0,12,3,12;pqqrd:contact=-70,70,-69.9,70 -70,70,-70,70 0,12,0,0;pqqrd:material=EPDM rubber;hood.top @ hood.top:mm1:41.4 @ hood.top=41.4;stand.room_h @ stand.room_h:mm1:46 @ stand.room_h=46;stand.deck_t @ stand.deck_t:mm1:10 @ stand.deck_t=10;5gjkq:layout=3400,0,0,0,90.2,140,140,12;k78i2:layout=6610,0,0,0,40,140,140,12;#=1g4czww",
+  "touches": "0=0;1=0;2=0;3=0;4=1;4:pqqrd=1;5=0;6=0;7=1;7:k78i2=1;8=1;8:k78i2=1",
+  "strength": "formed=",
+  "answer": "source=d1lyz1mt2166136261;axis=z;solid=2975842286;strength=3656219366;up=[0,0,1];asked=353159739;seconds=21",
+  "edges": "2ii95t=x 52~52 -67~67 near max0:49.25 max:67,y -21~-21 -66.99~67 middle min0:-23.25 max0:-18.75,z 12~12 12~12 near min:12 min:12|stand_holes hole [0,0,-1] from [44.75,-23.25,4] to [49.25,-18.75,12] 0t7z-em1k-314-neay-5zks-@5phw;1bp7s0=x 52~52 -67~67 near max0:49.25 max:67,y 21~21 -66.99~67 middle min0:18.75 max0:23.25,z 12~12 12~12 near min:12 min:12|stand_holes hole [0,0,-1] from [44.75,18.75,4] to [49.25,23.25,12] 0t7z-seke-314-1y7t-thqx-@medu"
+ },
+ "partBox": [
+  [-70,-70,0],
+  [70,70,12]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "temperature": "70 °C",
+ "clamps": [
+  {
+   "name": "Roof screw 1",
+   "faces": [
+    "roof_screws hole [0,0,-1] from [-44.47,-44.47,0] to [-38.97,-38.97,12] 0t7z-lbb2-314-zf6u-j78y-@klcf"
+   ]
+  },
+  {
+   "name": "Roof screw 2",
+   "faces": [
+    "roof_screws hole [0,0,-1] from [38.97,-44.47,0] to [44.47,-38.97,12] 0t7z-em1k-314-xodb-9319-@6a54"
+   ]
+  },
+  {
+   "name": "Roof screw 3",
+   "faces": [
+    "roof_screws hole [0,0,-1] from [-44.47,38.97,0] to [-38.97,44.47,12] 0t7z-bkrc-314-xodb-9319-@5qra"
+   ]
+  },
+  {
+   "name": "Roof screw 4",
+   "faces": [
+    "roof_screws hole [0,0,-1] from [38.97,38.97,0] to [44.47,44.47,12] 0t7z-seke-314-j78y-zf6u-@82lp"
+   ]
+  },
+  {
+   "name": "Roof",
+   "faces": [
+    "plate flat [0,0,-1] from [-70,-70,0] to [70,70,0] 0t7z-lpm3-75-@cva5"
+   ],
+   "rests": true
+  }
+ ],
+ "forces": [
+  {
+   "name": "Push",
+   "faces": [
+    "stand_holes hole [0,0,-1] from [-49.25,-23.25,4] to [-44.75,-18.75,12] 0t7z-lbb2-314-thqx-1y7t-@ugl7",
+    "stand_holes hole [0,0,-1] from [44.75,-23.25,4] to [49.25,-18.75,12] 0t7z-em1k-314-neay-5zks-@5phw",
+    "stand_holes hole [0,0,-1] from [-49.25,18.75,4] to [-44.75,23.25,12] 0t7z-bkrc-314-5zks-neay-@hmy1",
+    "stand_holes hole [0,0,-1] from [44.75,18.75,4] to [49.25,23.25,12] 0t7z-seke-314-1y7t-thqx-@medu"
+   ],
+   "force": ["100 N",0,0],
+   "supports": false
+  },
+  {
+   "name": "Bolts pull up",
+   "faces": [
+    "bolt_heads flat [0,0,-1] from [-51.27,-24.7,4] to [-42.73,-17.3,4] 0t7z-lbb2-50-qbap-yrrl-@3hcu",
+    "bolt_heads flat [0,0,-1] from [-51.27,17.3,4] to [-42.73,24.7,4] 0t7z-bkrc-50-2t4k-umqa-@3hcu"
+   ],
+   "force": [0,0,"108 N"],
+   "supports": false
+  },
+  {
+   "name": "Foot presses 1",
+   "faces": [
+    "plate flat [0,0,1] from [-67,-66.99,12] to [67,67,12] 0t7z-lpm3-77-@69vo"
+   ],
+   "spot": ["52 mm","-21 mm","12 mm"],
+   "force": [0,0,"-54 N"],
+   "supports": false
+  },
+  {
+   "name": "Foot presses 2",
+   "faces": [
+    "plate flat [0,0,1] from [-67,-66.99,12] to [67,67,12] 0t7z-lpm3-77-@69vo"
+   ],
+   "spot": ["52 mm","21 mm","12 mm"],
+   "force": [0,0,"-54 N"],
+   "supports": false
+  }
+ ]
+}

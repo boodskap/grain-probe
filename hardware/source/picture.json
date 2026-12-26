@@ -1,0 +1,361 @@
+{
+ "model": "model.json",
+ "out": "out",
+ "looks": {
+  "tray": "teal",
+  "stand": "white",
+  "roof_plate": "blue",
+  "gasket": "rubber",
+  "panel": "solar_panel",
+  "battery": "lipo",
+  "radio": "pcb_black",
+  "lora": "pcb_black",
+  "board": "pcb",
+  "*_plug": "cream",
+  "heat_switch": "cream",
+  "gland": "dark",
+  "grain_cable": "black"
+ },
+ "cutaway": {
+  "hide": [
+   "grain_cable"
+  ],
+  "cut": [
+   "base",
+   "hood",
+   "tray",
+   "shade",
+   "spacers",
+   "wire_sleeve",
+   "stand",
+   "panel",
+   "gland",
+   "roof_plate",
+   "gasket",
+   "roof",
+   "grain"
+  ],
+  "plane": {
+   "axis": "y",
+   "at": 0,
+   "remove": "-"
+  },
+  "view": [
+   0.18,
+   -1,
+   0.2
+  ],
+  "scene": [
+   {
+    "name": "roof",
+    "box": [
+     300,
+     160,
+     3
+    ],
+    "at": [
+     0,
+     0,
+     -71.5
+    ],
+    "look": "metal",
+    "holes": [
+     {
+      "at": [
+       0,
+       0,
+       -71.5
+      ],
+      "radius": 8
+     }
+    ]
+   },
+   {
+    "name": "post1",
+    "box": [
+     6,
+     36,
+     44
+    ],
+    "at": [
+     38,
+     0,
+     -95
+    ],
+    "look": "steel"
+   },
+   {
+    "name": "post2",
+    "box": [
+     6,
+     36,
+     44
+    ],
+    "at": [
+     102,
+     0,
+     -95
+    ],
+    "look": "steel"
+   },
+   {
+    "name": "arm",
+    "box": [
+     70,
+     36,
+     8
+    ],
+    "at": [
+     70,
+     0,
+     -121
+    ],
+    "look": "steel"
+   },
+   {
+    "name": "lead",
+    "cylinder": [
+     2.5,
+     150
+    ],
+    "axis": "z",
+    "at": [
+     0,
+     0,
+     -66
+    ],
+    "look": "black"
+   },
+   {
+    "name": "lead2",
+    "cylinder": [
+     2.5,
+     70
+    ],
+    "axis": "x",
+    "at": [
+     32.5,
+     0,
+     -141
+    ],
+    "look": "black"
+   },
+   {
+    "name": "cable",
+    "cylinder": [
+     7,
+     150
+    ],
+    "axis": "z",
+    "at": [
+     70,
+     0,
+     -200
+    ],
+    "look": "black"
+   },
+   {
+    "name": "sensor",
+    "cylinder": [
+     8.5,
+     26
+    ],
+    "axis": "z",
+    "at": [
+     70,
+     0,
+     -240
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "grain",
+    "box": [
+     300,
+     160,
+     90
+    ],
+    "at": [
+     0,
+     0,
+     -225
+    ],
+    "look": "#d9b066"
+   }
+  ],
+  "labels": {
+   "panel": [
+    "Solar panel",
+    "charges the battery",
+    "r"
+   ],
+   "hood": [
+    "Printed hood",
+    "sheds rain",
+    "l"
+   ],
+   "lora": [
+    "XIAO + LoRa radio",
+    "sends the temperatures",
+    "r"
+   ],
+   "board": [
+    "Circuit board",
+    "powers the cable to read it",
+    "l"
+   ],
+   "battery": [
+    "LiPo battery",
+    "stays outside the silo",
+    "l"
+   ],
+   "stand": [
+    "Stand",
+    "on the roof plate",
+    "r"
+   ],
+   "gland": [
+    "Cable gland",
+    "holds the thin lead",
+    "l"
+   ],
+   "roof_plate": [
+    "Roof plate",
+    "screwed to the roof",
+    "r"
+   ],
+   "roof": [
+    "Silo roof",
+    "sealed around one hole",
+    "l"
+   ],
+   "arm": [
+    "Silo's steel bracket",
+    "carries all the pull",
+    "r"
+   ],
+   "cable": [
+    "Sensor cable",
+    "steel rope inside, drawn short",
+    "l"
+   ],
+   "sensor": [
+    "Temperature sensor",
+    "one of five in the cable",
+    "r"
+   ],
+   "grain": [
+    "Grain",
+    "at most 5 m deep",
+    "l"
+   ]
+  }
+ },
+ "exploded": {
+  "view": [
+   0.6,
+   -1,
+   0.5
+  ],
+  "rows": [
+   "panel",
+   "shade",
+   [
+    "spacers",
+    "wire_sleeve"
+   ],
+   "hood",
+   [
+    "radio",
+    "lora"
+   ],
+   [
+    "battery_plug",
+    "solar_plug",
+    "heat_plug",
+    "probe_plug"
+   ],
+   "board",
+   "tray",
+   [
+    "battery",
+    "heat_switch"
+   ],
+   "base",
+   "stand",
+   "gland",
+   "roof_plate",
+   "gasket",
+   "grain_cable"
+  ],
+  "labels": {
+   "panel": [
+    "Solar panel",
+    "5 V, 60 mA, 68 × 37 mm"
+   ],
+   "shade": [
+    "Sunshade",
+    "printed"
+   ],
+   "spacers": [
+    "Spacers, wire sleeve",
+    "printed, air gap for cooling"
+   ],
+   "hood": [
+    "Hood",
+    "printed"
+   ],
+   "radio": [
+    "XIAO nRF52840",
+    "runs the program",
+    "r"
+   ],
+   "lora": [
+    "LoRa radio",
+    "Wio-SX1262, same kit",
+    "l"
+   ],
+   "board": [
+    "Circuit board",
+    "hardware/pcb",
+    "r"
+   ],
+   "tray": [
+    "Tray",
+    "printed"
+   ],
+   "battery": [
+    "LiPo battery",
+    "500 mAh, protected"
+   ],
+   "heat_switch": [
+    "Heat switch",
+    "KSD9700, 40 °C, N/C"
+   ],
+   "base": [
+    "Base",
+    "printed"
+   ],
+   "stand": [
+    "Stand",
+    "printed"
+   ],
+   "gland": [
+    "Cable gland",
+    "PG9, with its nut"
+   ],
+   "roof_plate": [
+    "Roof plate",
+    "printed"
+   ],
+   "gasket": [
+    "Gasket",
+    "2 mm EPDM rubber"
+   ],
+   "grain_cable": [
+    "Sensor cable",
+    "bought, five DS18B20"
+   ]
+  }
+ }
+}

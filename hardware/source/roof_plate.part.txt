@@ -1,0 +1,36 @@
+partdown 3
+part "Roof plate" {
+  material "ASA" (density: 1070 kg/m3)
+  color "#3f7cac"
+  made by print(walls: 6, infill: 50)
+  or made by print(walls: 6, infill: 50), material "PETG", warning "Loses more of its strength on a hot steel roof, and was not tested"
+
+  param plate_d = 140 mm in 130..200 mm "Plate diameter"
+  param plate_t = 12 mm in 12..16 mm "Plate thickness"
+  param gland_d = 15.8 mm in 12.4..20.6 mm "Hole for the gland's thread"
+  param nut_room = 24 mm in 20..27 mm "Room for the gland's nut"
+  let web = 4 mm
+
+  // Wide foot, so that the case's push spreads over the thin roof sheet
+  sketch plate_plan on xy { outline = circle(d: plate_d) }
+  plate = extrude(plate_plan, plate_t)
+  // Room for the gland's nut, from below, so that nothing has to pass the roof but the thin lead
+  sketch nut_plan on plate.bottom { room = circle(d: nut_room) }
+  nut_pocket = cut(nut_plan, depth: plate_t - web)
+  // The gland stands here and keeps rain out around the lead
+  gland_hole = hole(plate.top, at: [0, 0], d: gland_d)
+  // Four roofing screws with rubber washers into the roof sheet
+  roof_screws = hole(plate.top, at: ring(center: [0, 0], d: plate_d - 22 mm, count: 4, start: 45 deg), d: 5.5 mm)
+  // Four M4 bolts come up from below, so that a knock on the case presses the printed layers together
+  // why: screws into the plate from above pull its layers apart, and a poor print could break there
+  stand_holes = hole(plate.top, at: [[-47 mm, -21 mm], [47 mm, -21 mm], [-47 mm, 21 mm], [47 mm, 21 mm]], d: 4.5 mm)
+  // Hexagon rooms hold the bolts' heads, so that they can't turn or press on the rubber
+  sketch heads_plan on plate.bottom { heads = repeat(ngon(6, across: 7.4 mm), at: [[-47 mm, -21 mm], [47 mm, -21 mm], [-47 mm, 21 mm], [47 mm, 21 mm]]) }
+  bolt_heads = cut(heads_plan, depth: 4 mm)
+  // Rain runs off the rim, and hands meet no sharp edge
+  rim = fillet(edges(plate.top, plate.sides), 3 mm)
+
+  frame seat = place(plate.top, at: [0, 0])
+  frame under = place(plate.bottom, at: [0, 0])
+  frame print_bed = place(plate.top, at: [30 mm, 0])
+}
