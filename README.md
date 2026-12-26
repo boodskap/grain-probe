@@ -48,6 +48,10 @@ flowchart LR
 
 The pictures are drawn from the 3D model, with the cable shown short and the bracket only as an example. They show the [circuit board](#circuit-board); a hand-wired unit has the two radio boards stacked instead. Small details on the bought parts are simplified.
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 **The cable and the case are held separately, and that is the most important point of the design.** The grain pulls on the cable, so the cable hangs from the silo's own steel. The printed parts carry only the light case. Between the two there is a thin lead with slack in it.
 
 ## What it can and cannot see
@@ -186,9 +190,7 @@ Transistor legs differ between makers, so go by your part's own sheet. The radio
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [further up, beside the other pictures of the product](#how-it-fits-together).
 
 This board can replace the wiring above. The radio boards are the same bought ones, simplified in the pictures, and the program does not change. The cable's lead plugs in.
 
