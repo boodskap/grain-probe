@@ -2,8 +2,10 @@
 
 A small solar box for the roof of a grain silo or bin, with a cable of temperature sensors that hangs down in the grain. It shows the temperature at up to **five depths** and warns when the grain gets too warm or is warming up, which is often the first sign of moisture, insects or mould. It sends by LoRa to a [receiver](https://github.com/boodskap/lora-receiver) or to a LoRaWAN gateway, and the receiver can pass the readings on to [Boodskap](https://boodskap.io), an IoT platform.
 
-> [!IMPORTANT]
-> This is a proof of concept. The program compiles for the board and its rules are tested on a computer, but nothing has been printed, wired, hung in grain or run on a real board yet. Have someone qualified check the design, the wiring and above all the fitting before you use it. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
+> [!NOTE]
+> This is an open-source prototype, shared for you to build, learn from and improve. The programs are tested on a computer, and trying them on real boards is the next step. Please review the design for your own needs and use it at your own discretion. If you build one, we'd love to hear how it goes. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
+>
+> Have someone qualified check the fitting before you use it.
 
 **Who it is for:** farms, farmer groups, grain traders, warehouses, flour, rice and feed mills, seed companies and malt houses. It suits steel silos and bins with **at most 5 m of dry, free-flowing grain**, such as wheat, paddy, maize or millet.
 
